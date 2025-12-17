@@ -1,0 +1,9 @@
+pandas
+python-chess
+cairocffi
+Pillow
+zstandard
+duckdb
+cairosvg
+opencv-python
+ffmpeg-python

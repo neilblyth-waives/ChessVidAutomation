@@ -1,0 +1,38 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Large data files
+*.csv
+*.zst
+
+# Media files
+*.mp4
+*.mp3
+*.wav
+*.png
+*.jpg
+*.jpeg
+
+# Image directories
+mate_in_1_images/
+mate_in_1_images_filtered/
+puzzle_frames/
+
+# Video directories
+youtube_shorts/
+youtube_shorts_smaller/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.idea/
+.vscode/
+

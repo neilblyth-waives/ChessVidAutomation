@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "WebSearch",
+      "Bash(python3:*)",
+      "Bash(brew list:*)",
+      "Bash(echo:*)",
+      "Bash(export DYLD_LIBRARY_PATH:*)",
+      "Bash(source:*)",
+      "Bash(python:*)",
+      "Bash(pip show:*)",
+      "Bash(chmod:*)",
+      "Bash(export DYLD_FALLBACK_LIBRARY_PATH=/opt/homebrew/lib)",
+      "Bash(export DYLD_LIBRARY_PATH=/opt/homebrew/lib)",
+      "Bash(ffprobe:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "puzzle_id": "023Uk",
+  "rating": 2970,
+  "themes": ["crushing", "endgame", "long", "sacrifice"],
+  "fen": "4r1k1/7p/pR4p1/2p5/2qrppQ1/P6P/2P2PP1/1R4K1 b - - 1 33",
+  "moves": "e4e3 b6g6 g8h8 g4f5 h7g6 f5f6",
+  "brilliant_move": "Rg6+",
+  "piece_moved": "Rook",
+  "is_sacrifice": true,
+  "player_color": "White",
+  "video_format": "exaggerated_effects",
+  "video_duration": "13s",
+  "key_moment": "Rook sacrifice on g6 leading to unstoppable checkmate threat",
+  "difficulty": "Master level (2900+)",
+  "tactical_motif": "Deflection sacrifice - the rook draws the h-pawn away, opening lines for the queen",
+  "why_brilliant": "Most players would never sacrifice material in an endgame, but this forces Black's hand and creates an unstoppable mating attack. The key insight is that after hxg6, Qf6# is immediate checkmate.",
+  "video_path": "Brilliant/Shorts/exaggerated_effects/brilliant_epic_023Uk_r2970.mp4"
+}

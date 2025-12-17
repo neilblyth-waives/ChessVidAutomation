@@ -1,0 +1,18 @@
+[Event "Asymmetric Armies: Knights vs Bishops"]
+[Site "Stockfish Analysis"]
+[Date "2025.12.02"]
+[Round "1"]
+[White "Knights (15N + K)"]
+[Black "Bishops (15B + K)"]
+[Result "Checkmate - Black (Bishops) wins!"]
+[FEN "bbbbkbbb/bbbbbbbb/8/8/8/8/NNNNNNNN/NNNNKNNN w - - 0 1"]
+[SetUp "1"]
+
+1. Nbc3 Bfd5 3. Nxd5 Bgxd5 5. Nhf3 Bce5 7. Nxe5 Bgxe5
+9. Nac3 B5c6 11. Nbc4 Bhf6 13. Ncd4 Baxd4 15. Nxd4 Bxd4
+17. Nc1e2 Bxc3 19. Nexc3 Bxg2 21. Nhg3 Bxf1 23. Ngxf1 Bb4
+25. Nge2 B8g7 27. Nfe3 Bfxc3 29. Ndxc3 Bbxc3 31. Nb3 Ba6
+33. Nxc3 Bxc3 35. Nc1 Bxc4 37. Nxc4 Ba6 39. Ne2 Bb4
+41. Ne3 Bg5 43. Nfd1 Ba7 45. Nc4 Bxc4 47. Nec3 Bh4+
+49. Nf2 Bhxf2+ 51. Kd1 Bg4+ 53. Nf3 Bxc3 55. Kc1 Bae3+
+57. Nd2 Bexd2#
